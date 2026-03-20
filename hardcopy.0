@@ -1,0 +1,27 @@
+  File "tools/train.py", line 101, in main
+    solver.fit()
+  File "/root/RT-DETR/rtdetr_pytorch/tools/../src/solver/det_solver.py", line 184, in fit
+    test_stats, coco_evaluator = evaluate(
+  File "/root/miniconda3/envs/rtdetr/lib/python3.8/site-packages/torch/utils/_contextlib.py", li
+ne 115, in decorate_context
+    return func(*args, **kwargs)
+  File "/root/RT-DETR/rtdetr_pytorch/tools/../src/solver/det_engine.py", line 121, in evaluate
+    outputs = model(samples)
+  File "/root/miniconda3/envs/rtdetr/lib/python3.8/site-packages/torch/nn/modules/module.py", li
+ne 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/root/RT-DETR/rtdetr_pytorch/tools/../src/zoo/rtdetr/rtdetr.py", line 35, in forward
+    x = self.decoder(x, targets)
+  File "/root/miniconda3/envs/rtdetr/lib/python3.8/site-packages/torch/nn/modules/module.py", li
+ne 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/root/RT-DETR/rtdetr_pytorch/tools/../src/zoo/rtdetr/rtdetr_decoder.py", line 537, in fo
+rward
+    self._get_decoder_input(memory, spatial_shapes, denoising_class, denoising_bbox_unact)
+  File "/root/RT-DETR/rtdetr_pytorch/tools/../src/zoo/rtdetr/rtdetr_decoder.py", line 484, in _g
+et_decoder_input
+    memory = valid_mask.to(memory.dtype) * memory  # TODO fix type error for onnx export
+RuntimeError: The size of tensor a (8400) must match the size of tensor b (15309) at non-singlet
+on dimension 1
+(rtdetr) root@autodl-container-34hnzess2b-7b88d17c:~/RT-DETR/rtdetr_pytorch#  cat > output.txt
+^[[A^[[B^[[B^[[B^[[A^[[A^[[A^[[A^[[B^[[B^[[B^[[B^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A

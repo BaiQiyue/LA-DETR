@@ -1,0 +1,40 @@
+// {
+//     "version": "0.2.0",
+//     "configurations": [
+//         {
+//             "name": "RT-DETR调试",
+//             "type": "python",
+//             "request": "launch",
+//             "program": "${workspaceFolder}/tools/train.py",
+//             "args": [
+//                 "--config",
+//                 "configs/rtdetr/rtdetr_r50vd_6x_coco.yml"
+//             ],
+//             "console": "integratedTerminal",
+//             "justMyCode": false,
+//             "env": {
+//                 "PYTHONPATH": "${workspaceFolder}",
+//                 "CUDA_VISIBLE_DEVICES": "0"
+//             },
+//             "cwd": "${workspaceFolder}",
+//             "python": "/root/miniconda3/envs/rtdetr/bin/python3"
+//         }
+//     ]
+// }
+
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "rtdetr",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "tools/train.py",
+            "console": "integratedTerminal",
+            "args": [
+                "--config", "configs/rtdetr/rtdetr_r50vd_6x_coco.yml",
+            ],
+            "cwd": "/root/RT-DETR/rtdetr_pytorch/"
+        },
+    ]
+}
